@@ -1,0 +1,19 @@
+<div class="premium-select-wrapper" [class.disabled]="disabled" #selectWrapper>
+    <label *ngIf="label">{{ label }}</label>
+
+    <div class="select-box" [class.focused]="isOpen" (click)="toggleDropdown()">
+        <span>{{ selectedLabel }}</span>
+        <i class="material-icons arrow">expand_more</i>
+    </div>
+
+    <div class="dropdown" *ngIf="isOpen">
+        <input type="text" class="search-input" [(ngModel)]="search" placeholder="Search..." />
+
+        <ul class="options-list">
+            <li *ngFor="let option of filteredOptions" (click)="selectOption(option)" class="option-item">
+                <i *ngIf="option.icon" class="material-icons icon">{{ option.icon }}</i>
+                {{ option.label }}
+            </li>
+        </ul>
+    </div>
+</div>

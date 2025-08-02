@@ -1,0 +1,90 @@
+@import '../../../../theme/variables';
+
+.alert {
+  display: flex;
+  align-items: center;
+  padding: $spacing-md $spacing-lg;
+  border-radius: $radius-md;
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin: 0.75rem 0;
+  gap: 0.85rem;
+  border: 1px solid transparent;
+  background-color: var(--alert-bg);
+  color: var(--alert-text);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.05);
+  transition: background-color 0.3s ease, color 0.3s ease;
+
+  i.icon {
+    font-size: 1.3rem;
+    color: var(--alert-icon);
+    opacity: 0.9;
+  }
+
+  &.success {
+    --alert-bg: #ecfdf5;
+    --alert-text: #065f46;
+    --alert-icon: #10b981;
+    --alert-shadow: 0 4px 10px rgba(16, 185, 129, 0.2);
+    --alert-border: #a7f3d0;
+    border: 1px solid var(--alert-border);
+  }
+
+  &.warning {
+    --alert-bg: #fffbea;
+    --alert-text: #92400e;
+    --alert-icon: #facc15;
+    --alert-shadow: 0 4px 10px rgba(234, 179, 8, 0.2);
+    --alert-border: #fde68a;
+    border: 1px solid var(--alert-border);
+  }
+
+  &.info {
+    --alert-bg: #eff6ff;
+    --alert-text: #1e40af;
+    --alert-icon: #3b82f6;
+    --alert-shadow: 0 4px 10px rgba(59, 130, 246, 0.2);
+    --alert-border: #bfdbfe;
+    border: 1px solid var(--alert-border);
+  }
+
+  &.error {
+    --alert-bg: #fef2f2;
+    --alert-text: #991b1b;
+    --alert-icon: #ef4444;
+    --alert-shadow: 0 4px 10px rgba(239, 68, 68, 0.2);
+    --alert-border: #fecaca;
+    border: 1px solid var(--alert-border);
+  }
+
+  // Optional dark theme override
+  .dark-theme & {
+    &.success {
+      --alert-bg: rgba(16, 185, 129, 0.1);
+      --alert-text: #a7f3d0;
+      --alert-icon: #10b981;
+      --alert-border: rgba(16, 185, 129, 0.3);
+    }
+
+    &.warning {
+      --alert-bg: rgba(250, 204, 21, 0.08);
+      --alert-text: #fde68a;
+      --alert-icon: #facc15;
+      --alert-border: rgba(250, 204, 21, 0.3);
+    }
+
+    &.info {
+      --alert-bg: rgba(59, 130, 246, 0.08);
+      --alert-text: #bfdbfe;
+      --alert-icon: #3b82f6;
+      --alert-border: rgba(59, 130, 246, 0.3);
+    }
+
+    &.error {
+      --alert-bg: rgba(239, 68, 68, 0.08);
+      --alert-text: #fecaca;
+      --alert-icon: #ef4444;
+      --alert-border: rgba(239, 68, 68, 0.3);
+    }
+  }
+}

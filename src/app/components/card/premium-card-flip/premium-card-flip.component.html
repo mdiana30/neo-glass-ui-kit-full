@@ -1,0 +1,26 @@
+<div class="flip-card">
+  <div class="flip-card-inner">
+    <div class="flip-card-front" [style.backgroundImage]="'url(' + imageSrc + ')'">
+      <h3>{{ title }}</h3>
+    </div>
+
+    <div class="flip-card-side"></div>
+
+    <div class="flip-card-back">
+      <div class="back-content">
+        <h3>{{ title }}</h3>
+        <p>{{ description }}</p>
+
+        <ng-template [ngIf]="!premiumButton">
+          <app-button [label]="buttonText" [type]="buttonPalette" [size]="buttonSize" [icon]="buttonIcon"
+            [iconPosition]="buttonIconPosition" [fullWidth]="buttonFullWidth"></app-button>
+        </ng-template>
+
+        <ng-template [ngIf]="premiumButton">
+          <app-premium-button [label]="buttonText" [type]="buttonPalette" [size]="buttonSize" [icon]="buttonIcon"
+            [iconPosition]="buttonIconPosition" [fullWidth]="buttonFullWidth"></app-premium-button>
+        </ng-template>
+      </div>
+    </div>
+  </div>
+</div>

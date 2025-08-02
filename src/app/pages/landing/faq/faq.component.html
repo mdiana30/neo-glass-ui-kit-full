@@ -1,0 +1,16 @@
+<div class="faq-section">
+    <h2 class="section-title">
+        <span class="gradient-text">Frequently Asked Questions</span>
+    </h2>
+    <div class="faq-list">
+        <div class="faq-item" *ngFor="let faq of faqs; let i = index">
+            <button class="faq-question" (click)="toggleFaq(i)">
+                {{ faq.question }}
+                <span class="faq-icon">{{ faq.open ? '−' : '+' }}</span>
+            </button>
+            <div class="faq-answer" *ngIf="faq.open">
+                {{ faq.answer }}
+            </div>
+        </div>
+    </div>
+</div>

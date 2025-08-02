@@ -5,8 +5,21 @@
   <meta charset="utf-8">
   <title>NeoGlass</title>
   <base href="/">
+
+  <!-- MATERIAL ICONS -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+
+  <!-- THEME FROM LOCAL STORAGE (prevents flicker) -->
+  <script>
+    (function () {
+      const theme = localStorage.getItem('theme') || 'light';
+      document.body.classList.add(theme === 'dark' ? 'dark-theme' : 'light-theme');
+    })();
+  </script>
 </head>
 
-<body class="light-theme"><app-root></app-root></body>
+<body>
+  <app-root></app-root>
+</body>
 
 </html>

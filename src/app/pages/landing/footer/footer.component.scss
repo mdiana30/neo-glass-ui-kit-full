@@ -1,0 +1,95 @@
+@import 'src/theme/variables';
+
+.footer {
+    background-color: var(--card-bg);
+    color: var(--text-color);
+    padding: var(--spacing-xl) var(--spacing-lg) var(--spacing-lg);
+    border-top: 1px solid var(--separator-color);
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    box-shadow: var(--card-shadow);
+
+    .footer-container {
+        display: flex;
+        flex-direction: column;
+        gap: var(--spacing-xl);
+
+        @media (min-width: 768px) {
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .footer-logo {
+            max-width: 320px;
+
+            .brand {
+                font-size: 1.6rem;
+                font-weight: 800;
+                color: var(--primary-color);
+                display: inline-block;
+                margin-bottom: var(--spacing-sm);
+            }
+
+            .description {
+                font-size: 0.95rem;
+                opacity: 0.85;
+                line-height: 1.6;
+            }
+        }
+
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--spacing-xl);
+
+            .column {
+                display: flex;
+                flex-direction: column;
+                min-width: 140px;
+
+                h4 {
+                    font-size: 1rem;
+                    font-weight: 700;
+                    margin-bottom: var(--spacing-sm);
+                }
+
+                a {
+                    text-decoration: none;
+                    color: var(--text-color);
+                    font-size: 0.95rem;
+                    margin-bottom: 0.4rem;
+                    transition: color 0.3s ease, text-shadow 0.3s ease;
+
+                    &:hover {
+                        color: var(--primary-color);
+                        text-shadow: 0 0 2px var(--primary-color);
+                    }
+
+                    &[target='_blank'] {
+                        &::after {
+                            content: ' ↗';
+                            font-size: 0.8rem;
+                            opacity: 0.7;
+                            transition: transform 0.3s ease;
+                        }
+
+                        &:hover::after {
+                            transform: translateY(-1px);
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .footer-bottom {
+        text-align: center;
+        margin-top: var(--spacing-lg);
+        font-size: 0.85rem;
+        opacity: 0.6;
+
+        strong {
+            color: var(--primary-color);
+        }
+    }
+}

@@ -1,0 +1,46 @@
+NeoGlass UI Kit – Full + Landing
+Copyright (c) 2025 [Your Name or Company]
+
+This license applies to the "NeoGlass UI Kit – Full + Landing" package purchased from UI8, Gumroad, Creative Market, or ThemeForest.
+
+--------------------------------------------------------------------------------
+STANDARD LICENSE
+--------------------------------------------------------------------------------
+
+Permission is granted to any individual or entity who has purchased this product under the Standard License to use the UI Kit for:
+
+- Personal projects
+- Commercial projects
+- Internal company projects
+- SaaS applications and websites (up to 1,000 active monthly users)
+
+You MAY:
+- Use the components, styles, and templates in your own apps and websites
+- Modify the code, styles, and assets to suit your project needs
+- Use the kit in a client project (one per license)
+
+You MAY NOT:
+- Redistribute, resell, sublicense, or share the kit or any parts of it (even modified)
+- Use the UI Kit in a product that is competitive to this kit or its design (e.g., another UI kit, theme, or design system)
+- Use the kit in multiple client projects without an Extended License
+- Use the kit in projects exceeding 1,000 monthly active users without an Extended License
+
+--------------------------------------------------------------------------------
+EXTENDED LICENSE
+--------------------------------------------------------------------------------
+
+With the Extended License, you are permitted to:
+
+- Use the UI Kit in unlimited commercial products
+- Include it in software/apps distributed to paying customers
+- Integrate it into templates for resale (under strict terms)
+- Use it in high-scale SaaS platforms or internal enterprise software (unlimited users)
+
+You still MAY NOT:
+- Resell or redistribute the kit as-is or as part of a competing product
+- Claim ownership of the kit or its visual identity
+
+--------------------------------------------------------------------------------
+
+For support or licensing questions, contact: [your-email@example.com]
+

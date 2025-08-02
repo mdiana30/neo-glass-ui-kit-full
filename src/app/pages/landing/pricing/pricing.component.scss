@@ -1,0 +1,86 @@
+@import 'src/theme/variables';
+@import 'src/theme/mixins';
+
+.pricing-section {
+    @include section-background();
+
+    .section-title {
+        @include section-title();
+    }
+
+    .pricing-grid {
+        display: flex;
+        gap: var(--spacing-lg);
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .pricing-card {
+        position: relative;
+        width: 280px;
+        padding: var(--spacing-lg);
+        border: var(--border-gradient-1);
+        background: var(--border-gradient-1-bg);
+        border-radius: var(--radius-md);
+        box-shadow: var(--card-shadow);
+        backdrop-filter: var(--blur-md);
+        color: var(--text-color);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+        h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .price {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            margin-bottom: var(--spacing-md);
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin-bottom: var(--spacing-md);
+
+            li {
+                margin-bottom: 0.5rem;
+                font-size: 0.95rem;
+            }
+        }
+
+        .btn {
+            text-decoration: none;
+            padding: 0.5rem 1.25rem;
+            font-weight: 600;
+            border-radius: var(--radius-md);
+            display: inline-block;
+            color: var(--text-color);
+            background: transparent;
+            border: 1px solid var(--btn-outline-border);
+            transition: all 0.3s ease;
+
+            &:hover {
+                background: var(--btn-outline-hover-bg);
+                box-shadow: var(--btn-shadow);
+            }
+        }
+
+        &.featured {
+            border: var(--border-gradient-1);
+            background: var(--border-gradient-1-bg);
+            box-shadow: var(--neo-glow-combo), var(--card-shadow-hover);
+
+            .price {
+                color: var(--btn-primary-text);
+            }
+        }
+
+        &:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--card-shadow-hover);
+        }
+    }
+}

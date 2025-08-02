@@ -1,0 +1,6 @@
+<div class="premium-badge" [ngClass]="[type, variant]">
+  <ng-container *ngIf="variant === 'pulse'">
+    <span class="pulse-ring"></span>
+  </ng-container>
+  {{ content }}
+</div>

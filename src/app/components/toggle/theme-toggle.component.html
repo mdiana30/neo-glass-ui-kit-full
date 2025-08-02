@@ -1,0 +1,9 @@
+<div class="theme-transition-overlay" *ngIf="isTransitioning"></div>
+
+<label class="theme-switch">
+    <input type="checkbox" [checked]="isDark" (change)="toggleTheme()" />
+    <span class="slider">
+        <i class="fas fa-sun sun"></i>
+        <i class="fas fa-moon moon"></i>
+    </span>
+</label>

@@ -1,0 +1,168 @@
+@import './variables';
+// -----------------------------
+// Mixins – NeoGlass UI Kit
+// -----------------------------
+
+// Flex center utility
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+// Grid center
+@mixin grid-center {
+  display: grid;
+  place-items: center;
+}
+
+// Glassmorphism
+@mixin glass {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border-radius: $radius-md;
+}
+
+// Neumorphism (Dark)
+@mixin neumorphic-dark {
+  background: #1a1a1f;
+  box-shadow: 6px 6px 12px #0e0e12, -6px -6px 12px #26262c;
+  border-radius: $radius-md;
+}
+
+// Neumorphism (Light)
+@mixin neumorphic-light {
+  background: #f0f0f3;
+  box-shadow: 6px 6px 12px #d9d9d9, -6px -6px 12px #ffffff;
+  border-radius: $radius-md;
+}
+
+// Gradient background
+@mixin gradient-bg($from, $to) {
+  background: linear-gradient(135deg, $from, $to);
+}
+
+// Responsive text clamp
+@mixin clamp-lines($lines: 2) {
+  display: -webkit-box;
+  -webkit-line-clamp: $lines;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+// Transition shortcut
+@mixin transition($props...) {
+  transition: $props 0.25s ease-in-out;
+}
+
+// Custom scrollbar
+@mixin custom-scrollbar {
+  &::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: rgba(123, 97, 255, 0.4);
+    border-radius: 10px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
+
+// Section title mixin
+@mixin section-title() {
+  font-size: 1.5rem;
+  font-weight: 900;
+  margin-bottom: var(--spacing-lg);
+  line-height: 1.2;
+  position: relative;
+  display: inline-block;
+
+  .gradient-text {
+    background: var(--gradient-pink-purple);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-fill-color: transparent;
+    filter: brightness(1.1);
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -0.4rem;
+    width: 60%;
+    height: 3px;
+    background: var(--gradient-purple-blue);
+    border-radius: 999px;
+    opacity: 0.5;
+  }
+}
+
+// Section background mixin
+@mixin section-background {
+  position: relative;
+  padding: var(--spacing-xl) var(--spacing-lg);
+  border-radius: $radius-lg;
+  overflow: hidden;
+  text-align: center;
+  z-index: 1;
+  background-color: var(--card-glass-bg);
+  backdrop-filter: var(--blur-xxl);
+  -webkit-backdrop-filter: var(--blur-xxl);
+  box-shadow: var(--neo-glow-combo);
+  transition: all 0.3s ease-in-out;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 2px;
+    border-radius: $radius-lg;
+    background:
+      linear-gradient(135deg, #7048e8, #ff63cb, #67caff) border-box;
+    z-index: -1;
+    padding: 2px;
+    -webkit-mask:
+      linear-gradient(#fff 0 0) content-box,
+      linear-gradient(#fff 0 0);
+    mask:
+      linear-gradient(#fff 0 0) content-box,
+      linear-gradient(#fff 0 0);
+    -webkit-mask-composite: destination-out;
+    mask-composite: exclude;
+  }
+}
+
+// Responsive breakpoint
+@mixin respond($breakpoint) {
+  @if $breakpoint ==sm {
+    @media (max-width: 576px) {
+      @content;
+    }
+  }
+
+  @else if $breakpoint ==md {
+    @media (max-width: 768px) {
+      @content;
+    }
+  }
+
+  @else if $breakpoint ==lg {
+    @media (max-width: 992px) {
+      @content;
+    }
+  }
+
+  @else if $breakpoint ==xl {
+    @media (max-width: 1200px) {
+      @content;
+    }
+  }
+}

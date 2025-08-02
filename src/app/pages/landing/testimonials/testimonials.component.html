@@ -1,0 +1,17 @@
+<section class="testimonials-section">
+    <h2 class="section-title">
+        <span class="gradient-text">What People Say</span>
+    </h2>
+    <div class="testimonial-grid">
+        <div class="testimonial-card" *ngFor="let t of testimonials">
+            <div class="avatar">
+                <img [src]="t.avatar" [alt]="t.name" />
+            </div>
+            <p class="message">“{{ t.message }}”</p>
+            <div class="person">
+                <h4>{{ t.name }}</h4>
+                <span>{{ t.role }}</span>
+            </div>
+        </div>
+    </div>
+</section>

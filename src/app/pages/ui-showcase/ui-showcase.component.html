@@ -1,0 +1,208 @@
+<div class="ui-showcase-wrapper">
+  <div class="ui-showcase">
+    <div class="header">
+      <h2 class="section-title"><span class="gradient-text">NeoGlass UI Showcase</span></h2>
+    </div>
+
+    <app-tabs [tabs]="[
+      { label: 'Basic Components', key: 'basic' },
+      { label: 'Premium Components', key: 'premium' }
+    ]">
+
+      <!-- === BASIC COMPONENTS === -->
+      <div tab-basic>
+        <div class="tab-panel-content">
+          <h3 class="group-title">Basic Components</h3>
+
+          <!-- Buttons -->
+          <div class="component-box">
+            <h4 class="component-title">Buttons</h4>
+            <div class="grid-4">
+              <app-button label="Primary"></app-button>
+              <app-button label="Outline" type="outline"></app-button>
+              <app-button label="Ghost" type="ghost"></app-button>
+              <app-button label="Disabled" [disabled]="true"></app-button>
+              <app-button label="Loading" [loading]="true"></app-button>
+            </div>
+          </div>
+
+          <!-- Inputs & Alerts -->
+          <div class="grid-2">
+            <div class="component-box">
+              <h4 class="component-title">Inputs</h4>
+              <app-input placeholder="Basic input"></app-input>
+              <app-input placeholder="Disabled input" [disabled]="true"></app-input>
+            </div>
+            <div class="component-box">
+              <h4 class="component-title">Alerts</h4>
+              <app-alert type="success" message="Basic success alert"></app-alert>
+              <app-alert type="warning" message="Basic warning alert"></app-alert>
+              <app-alert type="error" message="Basic error alert"></app-alert>
+              <app-alert type="info" message="Basic info alert"></app-alert>
+            </div>
+          </div>
+
+          <!-- Cards & Badges -->
+          <div class="grid-2">
+            <div class="component-box">
+              <h4 class="component-title">Card & Badges</h4>
+              <app-card title="Basic Card" content="This is a basic card." footer="Read more"></app-card>
+            </div>
+            <div class="component-box">
+              <h4 class="component-title">Badges</h4>
+              <div class="badge-showcase">
+                <h5 class="badge-title">Inline Badges</h5>
+                <div class="inline-group">
+                  <app-badge content="Info" type="info" variant="inline"></app-badge>
+                  <app-badge content="Success" type="success" variant="inline"></app-badge>
+                  <app-badge content="Warning" type="warning" variant="inline"></app-badge>
+                  <app-badge content="Error" type="error" variant="inline"></app-badge>
+                </div>
+
+                <h5 class="badge-title">Absolute Badges</h5>
+                <div class="inline-group with-button">
+                  <div class="badge-button-wrapper">
+                    <app-button label="Inbox"></app-button>
+                    <app-badge content="!" type="error" variant="absolute"></app-badge>
+                  </div>
+                  <div class="badge-button-wrapper">
+                    <app-button label="New"></app-button>
+                    <app-badge content="5" type="success" variant="absolute"></app-badge>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- === PREMIUM COMPONENTS === -->
+      <div tab-premium>
+        <div class="tab-panel-content">
+          <h3 class="group-title premium">Premium Components</h3>
+
+          <!-- Premium Buttons -->
+          <div class="component-box">
+            <h4 class="component-title">Buttons</h4>
+            <div class="grid-4">
+              <app-premium-button label="Soft" type="soft"></app-premium-button>
+              <app-premium-button label="Glass"></app-premium-button>
+              <app-premium-button label="Neumorphic" type="neumorphic"></app-premium-button>
+              <app-premium-button label="Gradient" type="gradient"></app-premium-button>
+              <app-premium-button label="Glow" type="glow"></app-premium-button>
+            </div>
+          </div>
+
+          <!-- Premium Inputs -->
+          <div class="component-box">
+            <h4 class="component-title">Inputs</h4>
+            <div class="premium-inputs-container">
+
+              <div class="inputs-row">
+                <app-premium-input placeholder="Text"></app-premium-input>
+                <app-premium-input placeholder="Email" type="email" icon="mail"></app-premium-input>
+                <app-premium-input placeholder="Search" type="search" icon="search"></app-premium-input>
+              </div>
+
+              <div class="inputs-row">
+                <app-premium-input placeholder="Password" type="password" icon="lock"></app-premium-input>
+                <app-premium-input placeholder="Number" type="number" icon="calculate"></app-premium-input>
+                <app-premium-input placeholder="Accept terms" type="checkbox"></app-premium-input>
+              </div>
+
+              <div class="inputs-row">
+                <app-premium-select [options]="[
+      { value: 'email', label: 'Email', icon: 'mail' },
+      { value: 'phone', label: 'Phone', icon: 'phone' },
+      { value: 'chat', label: 'Chat', icon: 'chat' }
+    ]" [(selected)]="selectedOption" placeholder="Choose a contact method" [disabled]="false">
+                </app-premium-select>
+                <app-premium-input placeholder="Adjust volume" type="range"></app-premium-input>
+                <app-premium-input placeholder="Progress" type="progress" [progress]="60"></app-premium-input>
+              </div>
+
+              <div class="inputs-row">
+                <app-premium-input placeholder="Message..." type="textarea"></app-premium-input>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Premium Cards -->
+          <div class="component-box">
+            <h4 class="component-title">Cards</h4>
+            <div class="grid-2">
+              <app-premium-card-glass title="Glassmorphic Beauty"
+                description="Translucent backgrounds with modern blur effects"
+                imageSrc="./assets/images/glassmorphic-card-image.jpeg" icon="fas fa-layer-group"
+                buttonText="Get Started" premiumButton="true" buttonPalette="glass">
+              </app-premium-card-glass>
+
+              <app-premium-card-border title="Border Focused"
+                description="Clean border styles that frame your content elegantly"
+                imageSrc="./assets/images/border-focused-card.jpeg" icon="fas fa-border-style" buttonText="Explore Now"
+                premiumButton="true" buttonPalette="glow">
+              </app-premium-card-border>
+
+              <app-premium-card-flip title="Interactive Flip" description="Engaging 3D flip animations for rich UX"
+                imageSrc="./assets/images/flip-card-image.jpeg" buttonText="View Details" premiumButton="true"
+                buttonPalette="gradient">
+              </app-premium-card-flip>
+
+              <app-premium-card-gradient title="Cutting-Edge Gradient"
+                description="Ideal for contemporary interfaces seeking a refined yet dynamic aesthetic"
+                icon="fas fa-lightbulb" buttonText="Show more" premiumButton="true" buttonPalette="soft">
+              </app-premium-card-gradient>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <!-- Premium Badges & Tooltips -->
+            <div class="component-box">
+              <h4 class="component-title">Badges & Tooltips</h4>
+
+              <div class="badge-showcase">
+                <h5 class="badge-title">Premium Badges</h5>
+                <div class="badges-row">
+                  <app-premium-badge content="New" type="info" variant="inline"></app-premium-badge>
+                  <app-premium-badge content="Promo" type="warning" variant="inline"></app-premium-badge>
+                  <app-premium-badge content="Live" type="success" variant="pulse"></app-premium-badge>
+
+                  <div class="badge-button-wrapper">
+                    <app-premium-button label="Inbox" type="glass"></app-premium-button>
+                    <app-premium-badge content="!" type="error" variant="absolute"></app-premium-badge>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tooltip-showcase">
+                <h5 class="badge-title">Premium Tooltips</h5>
+                <div class="tooltips-row">
+                  <app-premium-tooltip text="Info tooltip" position="top" theme="light">
+                    <app-premium-button label="Hover me" type="glass"></app-premium-button>
+                  </app-premium-tooltip>
+
+                  <app-premium-tooltip text="Something is off" position="right" theme="dark">
+                    <app-premium-button label="Warning" type="neumorphic"></app-premium-button>
+                  </app-premium-tooltip>
+                </div>
+              </div>
+            </div>
+
+            <!-- Premium Alerts -->
+            <div class="component-box">
+              <h4 class="component-title">Alerts</h4>
+              <div *ngIf="toastMsg" class="toast-message">{{ toastMsg }}</div>
+              <ng-container *ngFor="let alert of premiumAlerts">
+                <app-premium-alert [type]="alert.type" [message]="alert.message" [autoDismiss]="false"
+                  (dismissedAlert)="onDismiss(alert.id)" (dismissAll)="onDismissAll()" (retry)="onRetry()"
+                  (undo)="onUndo()">
+                </app-premium-alert>
+              </ng-container>
+            </div>
+          </div>
+        </div>
+      </div>
+    </app-tabs>
+  </div>
+</div>

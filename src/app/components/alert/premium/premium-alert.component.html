@@ -1,0 +1,17 @@
+<div *ngIf="!dismissed" class="premium-alert" [ngClass]="type" [@fadeInOut]>
+  <span class="icon" [ngSwitch]="type">
+    <i *ngSwitchCase="'success'" class="fas fa-check-circle text-success"></i>
+    <i *ngSwitchCase="'error'" class="fas fa-times-circle text-error"></i>
+    <i *ngSwitchCase="'warning'" class="fas fa-exclamation-triangle text-warning"></i>
+    <i *ngSwitchDefault class="fas fa-info-circle text-info"></i>
+  </span>
+
+  <div class="message">
+    {{ message }}
+    <div class="actions">
+      <button *ngFor="let action of actions" (click)="onAction(action)">
+        {{ action }}
+      </button>
+    </div>
+  </div>
+</div>

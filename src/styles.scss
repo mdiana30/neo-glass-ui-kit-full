@@ -1,8 +1,14 @@
 @import './theme/theme';
 
 body {
+  transition: background-color 0.3s ease, color 0.3s ease;
   font-family: 'Inter', sans-serif;
   margin: 0;
-  background-color: var(--bg-color);
+  background: var(--bg-color);
   color: var(--text-color);
+  background-size: cover;
+  background-repeat: repeat;
+  background-position: top center;
+  max-width: -webkit-fill-available;
+  overflow-x: hidden;
 }

@@ -1,0 +1,8 @@
+<div class="tooltip-wrapper" (mouseenter)="visible = true" (mouseleave)="visible = false">
+  <ng-content></ng-content>
+
+  <div class="tooltip-box" *ngIf="visible" [ngClass]="[position, theme]">
+    {{ text }}
+    <span class="tooltip-arrow" [ngClass]="position"></span>
+  </div>
+</div>

@@ -1,0 +1,111 @@
+@import '../../../../theme/variables';
+
+.premium-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  line-height: 1;
+  white-space: nowrap;
+  backdrop-filter: blur(4px);
+  position: relative;
+  transition: all 0.2s ease-in-out;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+
+  &.inline {
+    position: relative;
+  }
+
+  &.absolute {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    z-index: 2;
+    padding: 0.45rem 0.6rem;
+    font-size: 0.65rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 24px;
+    height: 24px;
+  }
+
+  &.pulse {
+    position: relative;
+    overflow: visible;
+    z-index: 1;
+  }
+
+  &.info {
+    background-color: var(--badge-info-bg);
+    color: var(--badge-info-color);
+    box-shadow: var(--badge-info-shadow);
+    border: 1px solid var(--badge-info-border);
+  }
+
+  &.success {
+    background-color: var(--badge-success-bg);
+    color: var(--badge-success-color);
+    box-shadow: var(--badge-success-shadow);
+    border: 1px solid var(--badge-success-border);
+  }
+
+  &.warning {
+    background-color: var(--badge-warning-bg);
+    color: var(--badge-warning-color);
+    box-shadow: var(--badge-warning-shadow);
+    border: 1px solid var(--badge-warning-border);
+  }
+
+  &.error {
+    background-color: var(--badge-error-bg);
+    color: var(--badge-error-color);
+    box-shadow: var(--badge-error-shadow);
+    border: 1px solid var(--badge-error-border);
+  }
+
+  .pulse-ring {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    transform: translate(-50%, -50%);
+    border-radius: 20px;
+    background-color: currentColor;
+    opacity: 0.4;
+    animation: pulse-ring 1.2s infinite ease-in-out;
+    z-index: -1;
+  }
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: translate(-50%, -50%) scale(0.9);
+    opacity: 0.5;
+  }
+
+  70% {
+    transform: translate(-50%, -50%) scale(1.8);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translate(-50%, -50%) scale(1.8);
+    opacity: 0;
+  }
+}
+
+.badges-row {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+
+  app-premium-badge {
+    flex: 0 0 auto;
+  }
+}

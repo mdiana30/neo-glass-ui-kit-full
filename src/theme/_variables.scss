@@ -1,34 +1,51 @@
 // -------------------------------
-// 🎨 Color Palette (NeoGlass)
+// 🎨 Color Palette (NeoGlass Premium)
 // -------------------------------
 
 $color-primary: #4f8bff;
 $color-primary-dark: #3a6edc;
+$color-primary-light: #7dabff;
+
 $color-accent: #ff57c1;
+$color-accent-dark: #e746ac;
 
 $color-success: #1b7f5c;
-$color-warning: #a15c00;
-$color-info: #2563eb;
-$color-error: #c0392b;
+$color-success-light: #34d399;
 
-$color-bg-light: #f2f2f2;
-$color-bg-dark: #0f0f12;
+$color-warning: #a15c00;
+$color-warning-light: #fbbf24;
+
+$color-info: #2563eb;
+$color-info-light: #3b82f6;
+
+$color-error: #c0392b;
+$color-error-light: #ef4444;
+
+$color-bg-light: #f4f4f9;
+$color-bg-dark: #1a1a24;
 
 $color-surface-light: #ffffff;
-$color-surface-dark: #1a1a1f;
+$color-surface-dark: #202030;
+
+$color-main-light: #f1f1f1;
+$color-main-dark: #121218;
 
 $color-text-light: #1a1a1a;
 $color-text-dark: #f4f4f4;
+
+$gray-icon: #bbb;
 
 // -------------------------------
 // 📏 Spacing Scale
 // -------------------------------
 
+$spacing-xxs: 0.125rem; // 2px
 $spacing-xs: 0.25rem;   // 4px
 $spacing-sm: 0.5rem;    // 8px
 $spacing-md: 1rem;      // 16px
 $spacing-lg: 1.5rem;    // 24px
 $spacing-xl: 2rem;      // 32px
+$spacing-xxl: 3rem;     // 48px
 
 // -------------------------------
 // 🟢 Border Radius
@@ -38,18 +55,59 @@ $radius-xs: 4px;
 $radius-sm: 6px;
 $radius-md: 12px;
 $radius-lg: 20px;
+$radius-xl: 32px;
+$radius-full: 999px;
 
 // -------------------------------
 // 🌀 Shadows
 // -------------------------------
 
+$shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.06);
+$shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+$shadow-lg: 0 6px 20px rgba(0, 0, 0, 0.12);
+
 $shadow-glass: 0 4px 14px rgba(0, 0, 0, 0.08);
+$shadow-glass-dark: 0 4px 14px rgba(255, 255, 255, 0.06);
 $shadow-elevated: 0 6px 16px rgba(0, 0, 0, 0.15);
+
+// For hover state
+$shadow-hover-light: 0 6px 20px rgba(0, 0, 0, 0.12);
+$shadow-hover-dark: 0 6px 24px rgba(0, 0, 0, 0.6);
 
 // -------------------------------
 // 💎 Effects
 // -------------------------------
 
+$blur-xs: blur(2px);
 $blur-sm: blur(4px);
 $blur-md: blur(8px);
 $blur-lg: blur(12px);
+$blur-xl: blur(16px);
+$blur-xxl: blur(24px);
+
+// -------------------------------
+// 🖋️ Typography
+// -------------------------------
+
+$font-family: 'Inter', sans-serif;
+$font-size-xs: 0.75rem;
+$font-size-sm: 0.875rem;
+$font-size-md: 1rem;
+$font-size-lg: 1.25rem;
+$font-size-xl: 1.5rem;
+$font-size-xxl: 2rem;
+
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+// -------------------------------
+// 🧩 Component Specific (Optional Tokens)
+// -------------------------------
+
+$badge-radius: $radius-full;
+$btn-radius: $radius-md;
+$input-radius: $radius-md;
+$card-radius: $radius-md;
+$toggle-radius: 28px;

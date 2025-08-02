@@ -1,0 +1,51 @@
+@import 'src/theme/variables';
+
+.tabs-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.tab-list {
+  display: flex;
+  justify-content: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+
+  .tab-button {
+    padding: 0.65rem 1.6rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border-radius: var(--radius-lg);
+    border: 1px solid transparent;
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    position: relative;
+    z-index: 1;
+    color: var(--text-color);
+    background-image: linear-gradient(var(--bg-color), var(--bg-color)),
+      var(--gradient-purple-blue);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow: var(--neo-glow-blue);
+
+    &:hover {
+      background-image: linear-gradient(var(--bg-color), var(--bg-color)),
+        var(--gradient-purple-pink-blue);
+      box-shadow: var(--neo-glow-combo);
+      color: var(--text-color);
+    }
+
+    &.active {
+      color: #fff;
+      background: var(--gradient-purple-pink-blue);
+      border-color: transparent;
+      box-shadow: var(--neo-glow-combo);
+    }
+  }
+}
+
+.tab-content {
+  width: 100%;
+}

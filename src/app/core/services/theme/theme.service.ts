@@ -14,7 +14,7 @@ export class ThemeService {
   }
 
   private initTheme(): void {
-    const savedTheme = localStorage.getItem('neo-glass-theme') as 'light' | 'dark' | null;
+    const savedTheme = localStorage.getItem('theme') as 'light' | 'dark' | null;
     this.setTheme(savedTheme || 'light');
   }
 
@@ -25,7 +25,7 @@ export class ThemeService {
     body.classList.remove(this.lightClass, this.darkClass);
     body.classList.add(theme === 'dark' ? this.darkClass : this.lightClass);
 
-    localStorage.setItem('neo-glass-theme', theme);
+    localStorage.setItem('theme', theme);
   }
 
   toggleTheme(): void {

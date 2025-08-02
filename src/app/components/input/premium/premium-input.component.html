@@ -1,0 +1,62 @@
+<div class="premium-input-wrapper" [class.disabled]="disabled" [class.rounded]="rounded"
+  [class.checkbox-wrapper]="type === 'checkbox' || type === 'switch'">
+
+  <!-- === RANGE & PROGRESS === -->
+  <ng-container *ngIf="type === 'range' || type === 'progress'; else otherInputs">
+    <div class="input-container horizontal-value">
+      <label *ngIf="label" class="range-label">{{ label }}</label>
+
+      <input *ngIf="type === 'range'" type="range" [min]="min" [max]="max" [step]="step" [disabled]="disabled"
+        [(ngModel)]="value" (input)="onValueChange($event)" (input)="updateRangeFill(value, max)"/>
+
+      <progress *ngIf="type === 'progress'" [value]="progress || value" [max]="max"></progress>
+
+      <div class="range-value">{{ type === 'range' ? value : (progress || value) + '%' }}</div>
+    </div>
+  </ng-container>
+
+  <!-- === OTHER INPUT TYPES === -->
+  <ng-template #otherInputs>
+    <div class="input-container" [ngClass]="{
+        'has-icon': icon,
+        left: iconPosition === 'left',
+        right: iconPosition === 'right'
+      }">
+
+      <!-- ICON LEFT -->
+      <ng-container *ngIf="icon && iconPosition === 'left'">
+        <i class="icon left material-icons">{{ icon }}</i>
+      </ng-container>
+
+      <!-- TEXTAREA -->
+      <textarea *ngIf="type === 'textarea'" [placeholder]="placeholder" [(ngModel)]="value" [disabled]="disabled"
+        (input)="onValueChange($event)"></textarea>
+
+      <!-- CHECKBOX & SWITCH -->
+      <ng-container *ngIf="type === 'checkbox' || type === 'switch'">
+        <input type="checkbox" [checked]="value" [disabled]="disabled" (change)="onValueChange($event)" />
+        <label *ngIf="label" (click)="value = !value; valueChange.emit(value)">
+          {{ label }}
+        </label>
+      </ng-container>
+
+      <!-- INPUT STANDARD -->
+      <input *ngIf="type !== 'textarea' && type !== 'select' && type !== 'checkbox' && type !== 'switch'"
+        [type]="inputType" [placeholder]="placeholder" [(ngModel)]="value" [disabled]="disabled"
+        (input)="onValueChange($event)" [attr.autocomplete]="'new-password'" />
+
+      <!-- TOGGLE PASSWORD -->
+      <button *ngIf="type === 'password'" type="button" class="toggle-password" (click)="togglePassword()"
+        [attr.aria-label]="'Toggle password visibility'">
+        <i class="material-icons">
+          {{ showPassword ? 'visibility_off' : 'visibility' }}
+        </i>
+      </button>
+
+      <!-- ICON RIGHT -->
+      <ng-container *ngIf="icon && iconPosition === 'right'">
+        <i class="icon right material-icons">{{ icon }}</i>
+      </ng-container>
+    </div>
+  </ng-template>
+</div>

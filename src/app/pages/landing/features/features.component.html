@@ -1,0 +1,10 @@
+<div class="features-section">
+    <h2 class="section-title"><span class="gradient-text">What’s Inside</span></h2>
+    <div class="features-grid">
+        <div class="feature-item" *ngFor="let feature of features">
+            <div class="feature-icon">{{ feature.icon }}</div>
+            <h3 class="feature-title">{{ feature.title }}</h3>
+            <p class="feature-description">{{ feature.description }}</p>
+        </div>
+    </div>
+</div>

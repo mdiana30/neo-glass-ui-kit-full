@@ -1,107 +1,64 @@
-# 🧊 NeoGlass UI Kit — Standard Package
+# 🌌 NeoGlass UI Kit – Full + Landing
 
-Welcome to the **NeoGlass UI Kit – Standard Edition**, a modern and lightweight component library built with **Angular** and **SCSS**, designed for beautiful interfaces with built-in **dark/light theme support**.
-
-This package is perfect for developers and designers who want a clean and functional starting point for their modern web apps.
+**NeoGlass** is a premium Angular UI Kit built with elegance, flexibility, and performance in mind. Featuring a modern glassmorphic and neumorphic design, full light/dark theme support, and a complete component showcase – this kit is crafted to accelerate your development and impress your users.
 
 ---
 
-## 📦 What's Included
+## 🚀 What's Included
 
-The Standard Package contains all the core UI components with a glassmorphic aesthetic and responsive design:
+### ✅ **Standard Components**
+- Buttons (Basic + Premium variants)
+- Inputs (Text, Password, Number, Range, Search, Email, Select, Textarea)
+- Badges (Absolute, Inline, Pulse)
+- Alerts (Standard + Premium with actions, animation, auto-dismiss)
+- Tooltips (Light/Dark mode, animated)
+- Cards (Basic + Premium, responsive)
+- Switches, Checkboxes, Progress Bars
+- Tabs, FAQ Component, Language Switcher
 
-### ✅ Basic Components
-- **Buttons** – Primary, Outline, Ghost, Disabled
-- **Inputs** – Form-ready, theme-aware
-- **Alerts** – Success, Warning, Info, Error (with icons)
-- **Badges** – Inline and absolute types with variants
-- **Cards** – Elegant content blocks with headers and footers
+### 🌟 **Premium Features**
+- Glassmorphic & neumorphic design across all components
+- Fully customizable with global SCSS variables
+- Modern gradient fills, soft shadows, animated borders
+- Fully responsive layout with mobile-first design
+- Theme toggle with full-screen transition effect
+- Custom searchable dropdown with icon support
 
-### 🌗 Theming
-- Full **dark/light mode** with seamless toggle support
-- SCSS variables for easy customization
-- Shared design tokens for colors, spacing, typography
+### 📈 **Pages Included**
+- Landing Page (Hero, Features, Pricing, Testimonials, CTA)
+- UI Showcase (Standard + Premium components with tabs)
+- Analytics Page (with advanced charts)
+- Product & User Detail Pages (with editable fields, activity, suppliers, etc.)
+---
 
-### 🧱 Tech Stack
-- **Angular 17+**
-- **SCSS Modular Architecture**
-- Fully standalone components
-- Built-in routing and UI showcase page
+## 💡 Technologies Used
+
+- **Angular** (v16+)
+- **SCSS** with full variable-based theming
+- **Font Awesome** for icons
+- **Responsive design** with Flex/Grid
+- **No external UI libraries** (fully custom)
 
 ---
 
-## 🚀 Getting Started
+## 🌗 Theme System
 
-1. **Clone the repository** or copy the `standard` folder:
-   ```bash
-   git clone https://github.com/mdiana30/neo-glass-ui-kit-standard.git
-   cd neoglass-ui-kit/packages/standard
-   ```
-
-2. **Install dependencies**:
-   ```bash
-   npm install
-   ```
-
-3. **Run the development server**:
-   ```bash
-   ng serve
-   ```
-
-4. Open `http://localhost:4200` to explore the component showcase.
+- Toggle between **light** and **dark** mode
+- Fully customizable via `theme.scss`
+- Variables for every component:
+  - `--input-bg-premium`, `--card-border`, `--text-color`, `--dropdown-bg`, etc.
+- Theme persists using `localStorage`
 
 ---
 
-## 🧩 Folder Structure
+## 🛠 How to Install
 
-```
-standard/
-├── src/
-│   ├── app/
-│   │   ├── components/       → All UI components
-│   │   ├── pages/            → Showcase page
-│   │   ├── theme/            → SCSS variables, themes, mixins
-│   │   └── app.component.*   → Root component
-│   └── index.html
-├── angular.json
-├── package.json
-└── README.md
-```
+```bash
+# Clone the project
+https://github.com/mdiana30/neo-glass-ui-kit-full.git
 
----
+# Install dependencies
+npm install
 
-## 🎨 Customization
-
-You can easily modify colors, spacings, typography, and component behavior via the SCSS configuration files in:
-
-```
-src/app/theme/
-├── _variables.scss
-├── _mixins.scss
-├── _theme.scss
-```
-
----
-
-## 📄 License
-
-This version is licensed for personal and commercial use under the **Standard License**.
-To use it in products for resale or SaaS apps, please purchase the **Extended License**.
-
----
-
-## 💼 Other Packages
-
-| Package                | Description                             |
-|------------------------|-----------------------------------------|
-| Full + Landing         | Includes everything + landing page demo |
-| Extended License       | For commercial distribution/SaaS usage  |
-
----
-
-## 💬 Support
-
-If you find any issues or want to suggest improvements, feel free to contact us at:
-📧 **glowframe60@gmail.com**
-
-Thank you for using NeoGlass UI Kit – Standard Edition ✨
+# Start the development server
+ng serve

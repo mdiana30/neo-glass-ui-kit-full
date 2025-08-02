@@ -1,0 +1,209 @@
+@import '../../../theme/variables';
+@import '../../../theme/mixins';
+
+.ui-showcase-wrapper {
+    padding: 3rem 1rem;
+    display: flex;
+    justify-content: center;
+}
+
+.ui-showcase {
+    max-width: 1280px;
+    width: 100%;
+    transition: all 0.3s ease-in-out;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 2.5rem;
+
+    .section-title {
+        @include section-title();
+        font-size: 2.2rem;
+    }
+}
+
+.component-box {
+    @include section-background();
+    margin-bottom: 2.5rem;
+    padding: 1.5rem;
+    border-radius: $radius-lg;
+    box-shadow: var(--neo-glow-combo);
+
+    h4.component-title {
+        font-size: 1.2rem;
+        font-weight: 600;
+        margin-bottom: 1.5rem;
+        color: var(--text-color);
+        border-left: 4px solid var(--primary-color);
+        padding-left: 1rem;
+        text-align: left;
+    }
+}
+
+.group-title {
+    margin-bottom: $spacing-xl;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--text-color);
+    text-align: left;
+}
+
+.tab-panel-content {
+    padding: 0 $spacing-xxl;
+}
+
+// === GRID LAYOUTS ===
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+
+    @media (max-width: 768px) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1.5rem;
+}
+
+.inline-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.with-button {
+    flex-direction: column;
+    gap: 1.25rem;
+
+    @media (min-width: 500px) {
+        flex-direction: row;
+        align-items: center;
+    }
+}
+
+.badge-button-wrapper {
+    position: relative;
+    display: inline-block;
+
+    app-badge,
+    app-premium-badge {
+        position: absolute;
+        top: -6px;
+        right: -6px;
+    }
+}
+
+// === TOAST MESSAGE ===
+
+.toast-message {
+    padding: 0.75rem 1.25rem;
+    background: var(--toast-bg);
+    border: 1px solid var(--toast-border);
+    border-radius: 0.5rem;
+    backdrop-filter: blur(8px);
+    color: var(--toast-text);
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+    animation: fadeIn 0.3s ease-in-out;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    max-width: 400px;
+}
+
+// === PREMIUM INPUTS ===
+
+.premium-inputs-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+    width: 100%;
+}
+
+.inputs-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+
+    app-premium-input {
+        flex: 1 1 300px;
+    }
+}
+
+// === BADGES & TOOLTIP ===
+
+.badge-showcase,
+.tooltip-showcase {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+
+    .badge-title {
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: var(--text-color);
+        margin-bottom: 0.25rem;
+        text-align: left;
+    }
+    
+
+    .badges-row,
+    .tooltips-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        align-items: center;
+    }
+
+    app-premium-badge,
+    app-premium-tooltip {
+        flex: 0 0 auto;
+    }
+}
+
+// === DEFAULT WIDTH FOR COMPONENTS ===
+
+app-button,
+app-premium-button,
+app-input,
+app-premium-input,
+app-alert,
+app-premium-alert,
+app-card,
+app-premium-card,
+app-tooltip {
+    width: 100%;
+}
+
+// === TABS ===
+
+app-tabs {
+    display: block;
+    width: 100%;
+    background-color: var(--bg-color);
+    border-radius: 20px;
+    box-shadow: var(--card-shadow);
+    padding: 1.5rem;
+}
+
+app-premium-card-gradient {
+    overflow: hidden;
+    border-radius: $radius-lg;
+}
+
+:host::ng-deep {
+    .tab-list {
+        margin-top: $spacing-xl;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+}
