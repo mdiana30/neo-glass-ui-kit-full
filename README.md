@@ -27,8 +27,6 @@
 ### 📈 **Pages Included**
 - Landing Page (Hero, Features, Pricing, Testimonials, CTA)
 - UI Showcase (Standard + Premium components with tabs)
-- Analytics Page (with advanced charts)
-- Product & User Detail Pages (with editable fields, activity, suppliers, etc.)
 ---
 
 ## 💡 Technologies Used
